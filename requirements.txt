@@ -1,4 +1,5 @@
 flask
+gunicorn
 qrcode
 pillow
 pandas
